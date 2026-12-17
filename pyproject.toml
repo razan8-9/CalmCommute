@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calmcommute"
+version = "0.1.0"
+description = "Sensory-friendly trip planner over sample data (fictional Riverton, not live transit)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+calmcommute = "calmcommute.cli:main"
+
+[tool.setuptools]
+packages = ["calmcommute"]

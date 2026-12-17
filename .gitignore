@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Binary previews are generated locally; the committed preview is the SVG.
+preview/*.png
+preview/*.gif

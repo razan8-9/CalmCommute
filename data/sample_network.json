@@ -1,0 +1,734 @@
+{
+  "sample_data": true,
+  "notice": "SAMPLE DATA: Riverton is a fictional city invented for CalmCommute. This is not a real transit network and must not be used for actual travel.",
+  "city": "Riverton (fictional sample city)",
+  "time_bands": [
+    "morning_peak",
+    "midday",
+    "evening_peak",
+    "evening"
+  ],
+  "transfer_wait_minutes": 3,
+  "stations": [
+    {
+      "id": "north-park",
+      "name": "North Park",
+      "x": 18,
+      "y": 8,
+      "step_free": true,
+      "landmark": "the park gates with the green clock",
+      "sensory_notes": "Open-air stop next to the park; usually calm, birdsong louder than traffic."
+    },
+    {
+      "id": "hillcrest",
+      "name": "Hillcrest",
+      "x": 30,
+      "y": 18,
+      "step_free": true,
+      "landmark": "the bakery with the yellow awning",
+      "sensory_notes": "Small raised platform, sheltered seating, low announcements volume."
+    },
+    {
+      "id": "botanical-garden",
+      "name": "Botanical Garden",
+      "x": 42,
+      "y": 26,
+      "step_free": true,
+      "landmark": "the glasshouse entrance",
+      "sensory_notes": "Quiet stop; gravel path nearby can be uneven in wet weather."
+    },
+    {
+      "id": "university",
+      "name": "University",
+      "x": 54,
+      "y": 32,
+      "step_free": true,
+      "landmark": "the main library steps",
+      "sensory_notes": "Busy between lectures; wide platforms and clear signs."
+    },
+    {
+      "id": "northgate",
+      "name": "Northgate",
+      "x": 66,
+      "y": 14,
+      "step_free": true,
+      "landmark": "the clock tower entrance",
+      "sensory_notes": "Large concourse; echoey at peak times, calmer near the side entrance."
+    },
+    {
+      "id": "tech-park",
+      "name": "Tech Park",
+      "x": 82,
+      "y": 8,
+      "step_free": true,
+      "landmark": "the glass office building with the blue sign",
+      "sensory_notes": "Modern stop with level boarding and seating with backs."
+    },
+    {
+      "id": "elm-street",
+      "name": "Elm Street",
+      "x": 76,
+      "y": 26,
+      "step_free": true,
+      "landmark": "the row of elm trees by the bookshop",
+      "sensory_notes": "Residential street stop; low traffic noise."
+    },
+    {
+      "id": "canal-side",
+      "name": "Canal Side",
+      "x": 85,
+      "y": 40,
+      "step_free": true,
+      "landmark": "the canal bridge with the red railing",
+      "sensory_notes": "Waterside stop; occasional bicycle bells on the towpath."
+    },
+    {
+      "id": "westfield",
+      "name": "Westfield",
+      "x": 8,
+      "y": 44,
+      "step_free": true,
+      "landmark": "the community centre entrance",
+      "sensory_notes": "Terminus with plenty of seating; buses idle nearby in the morning."
+    },
+    {
+      "id": "clinic",
+      "name": "Clinic",
+      "x": 26,
+      "y": 42,
+      "step_free": true,
+      "landmark": "the clinic entrance with the blue cross sign",
+      "sensory_notes": "Level access throughout; waiting area indoors if the weather is bad."
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "x": 46,
+      "y": 44,
+      "step_free": true,
+      "landmark": "the library entrance between the stone lions",
+      "sensory_notes": "Calm stop; the library foyer is a quiet place to wait."
+    },
+    {
+      "id": "central",
+      "name": "Central Station",
+      "x": 56,
+      "y": 48,
+      "step_free": true,
+      "landmark": "the main departure board",
+      "sensory_notes": "Biggest interchange in Riverton; bright, echoey, frequent announcements."
+    },
+    {
+      "id": "market-square",
+      "name": "Market Square",
+      "x": 63,
+      "y": 57,
+      "step_free": false,
+      "landmark": "the market entrance with the striped canopy",
+      "sensory_notes": "Stairs only to the platforms. Market days are loud and crowded at street level."
+    },
+    {
+      "id": "stadium",
+      "name": "Stadium",
+      "x": 73,
+      "y": 48,
+      "step_free": false,
+      "landmark": "the stadium gate with the floodlights",
+      "sensory_notes": "Stairs only. Very loud and crowded on match days."
+    },
+    {
+      "id": "eastvale",
+      "name": "Eastvale",
+      "x": 91,
+      "y": 52,
+      "step_free": true,
+      "landmark": "the post office on the corner",
+      "sensory_notes": "Small terminus; level boarding, little shelter."
+    },
+    {
+      "id": "museum",
+      "name": "Museum",
+      "x": 38,
+      "y": 58,
+      "step_free": false,
+      "landmark": "the museum steps with the banners",
+      "sensory_notes": "Stairs down to the stop; the museum cafe is a quiet waiting spot."
+    },
+    {
+      "id": "old-town",
+      "name": "Old Town",
+      "x": 78,
+      "y": 58,
+      "step_free": true,
+      "landmark": "the cobbled square by the fountain",
+      "sensory_notes": "Cobbles near the fountain; the stop itself has smooth paving and level boarding."
+    },
+    {
+      "id": "harborfront",
+      "name": "Harborfront",
+      "x": 66,
+      "y": 69,
+      "step_free": true,
+      "landmark": "the harbour railings by the ferry sign",
+      "sensory_notes": "Open and breezy; gulls can be loud near the water."
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "x": 50,
+      "y": 76,
+      "step_free": true,
+      "landmark": "the riverside path signpost",
+      "sensory_notes": "Quiet riverside stop; unlit path after dark, lit shelter at the stop."
+    },
+    {
+      "id": "south-market",
+      "name": "South Market",
+      "x": 72,
+      "y": 80,
+      "step_free": true,
+      "landmark": "the covered market hall entrance",
+      "sensory_notes": "Level access; food stalls nearby, smells can be strong at lunchtime."
+    },
+    {
+      "id": "south-pier",
+      "name": "South Pier",
+      "x": 58,
+      "y": 88,
+      "step_free": true,
+      "landmark": "the pier entrance with the white arch",
+      "sensory_notes": "Open-air terminus; windy, with sea noise in the background."
+    },
+    {
+      "id": "beach-road",
+      "name": "Beach Road",
+      "x": 85,
+      "y": 91,
+      "step_free": true,
+      "landmark": "the lifeguard hut by the beach steps",
+      "sensory_notes": "Quiet terminus near the beach; sand sometimes blows across the platform."
+    }
+  ],
+  "lines": [
+    {
+      "id": "M1",
+      "name": "Metro M1",
+      "mode": "metro",
+      "color": "#2563eb",
+      "stations": [
+        "northgate",
+        "university",
+        "central",
+        "market-square",
+        "harborfront",
+        "south-pier"
+      ]
+    },
+    {
+      "id": "T1",
+      "name": "Tram T1",
+      "mode": "tram",
+      "color": "#0f766e",
+      "stations": [
+        "hillcrest",
+        "botanical-garden",
+        "university",
+        "library",
+        "market-square",
+        "old-town",
+        "harborfront"
+      ]
+    },
+    {
+      "id": "T2",
+      "name": "Tram T2",
+      "mode": "tram",
+      "color": "#7c3aed",
+      "stations": [
+        "tech-park",
+        "northgate",
+        "elm-street",
+        "canal-side",
+        "old-town",
+        "south-market",
+        "south-pier"
+      ]
+    },
+    {
+      "id": "B1",
+      "name": "Bus B1",
+      "mode": "bus",
+      "color": "#b45309",
+      "stations": [
+        "westfield",
+        "clinic",
+        "central",
+        "stadium",
+        "eastvale"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "Bus B2",
+      "mode": "bus",
+      "color": "#be185d",
+      "stations": [
+        "north-park",
+        "hillcrest",
+        "clinic",
+        "library",
+        "museum",
+        "riverside",
+        "beach-road"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "Bus B4",
+      "mode": "bus",
+      "color": "#0369a1",
+      "stations": [
+        "old-town",
+        "south-market",
+        "beach-road"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "line": "M1",
+      "from": "northgate",
+      "to": "university",
+      "minutes": 4,
+      "step_free": true,
+      "noise": 4,
+      "crowding": {
+        "morning_peak": "high",
+        "midday": "moderate",
+        "evening_peak": "high",
+        "evening": "low"
+      },
+      "sensory_notes": "Underground; braking noise and echoing announcements."
+    },
+    {
+      "line": "M1",
+      "from": "university",
+      "to": "central",
+      "minutes": 3,
+      "step_free": true,
+      "noise": 5,
+      "crowding": {
+        "morning_peak": "high",
+        "midday": "high",
+        "evening_peak": "high",
+        "evening": "moderate"
+      },
+      "sensory_notes": "Busiest metro stretch; standing room only at peak times."
+    },
+    {
+      "line": "M1",
+      "from": "central",
+      "to": "market-square",
+      "minutes": 3,
+      "step_free": false,
+      "noise": 5,
+      "crowding": {
+        "morning_peak": "high",
+        "midday": "high",
+        "evening_peak": "high",
+        "evening": "moderate"
+      },
+      "sensory_notes": "Underground and crowded; stairs only at Market Square."
+    },
+    {
+      "line": "M1",
+      "from": "market-square",
+      "to": "harborfront",
+      "minutes": 4,
+      "step_free": false,
+      "noise": 4,
+      "crowding": {
+        "morning_peak": "high",
+        "midday": "moderate",
+        "evening_peak": "high",
+        "evening": "low"
+      },
+      "sensory_notes": "Stairs only at Market Square; train gets quieter after the market."
+    },
+    {
+      "line": "M1",
+      "from": "harborfront",
+      "to": "south-pier",
+      "minutes": 5,
+      "step_free": true,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "moderate",
+        "midday": "moderate",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Above ground along the harbour; brighter and calmer."
+    },
+    {
+      "line": "T1",
+      "from": "hillcrest",
+      "to": "botanical-garden",
+      "minutes": 4,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "low",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Street-level tram through a leafy area; gentle bell at crossings."
+    },
+    {
+      "line": "T1",
+      "from": "botanical-garden",
+      "to": "university",
+      "minutes": 4,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "moderate",
+        "midday": "low",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Street-level; students board at University, quieter before that."
+    },
+    {
+      "line": "T1",
+      "from": "university",
+      "to": "library",
+      "minutes": 5,
+      "step_free": true,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "moderate",
+        "midday": "moderate",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Slow street running with frequent stops."
+    },
+    {
+      "line": "T1",
+      "from": "library",
+      "to": "market-square",
+      "minutes": 5,
+      "step_free": false,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "moderate",
+        "midday": "high",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Market crowds board here at midday; stairs only at Market Square."
+    },
+    {
+      "line": "T1",
+      "from": "market-square",
+      "to": "old-town",
+      "minutes": 4,
+      "step_free": false,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "moderate",
+        "midday": "moderate",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Stairs only at Market Square; cobbled streets at Old Town end."
+    },
+    {
+      "line": "T1",
+      "from": "old-town",
+      "to": "harborfront",
+      "minutes": 5,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "moderate",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Along the harbour edge; open views, moderate breeze."
+    },
+    {
+      "line": "T2",
+      "from": "tech-park",
+      "to": "northgate",
+      "minutes": 6,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "moderate",
+        "midday": "low",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Modern tram, level boarding, quiet motors."
+    },
+    {
+      "line": "T2",
+      "from": "northgate",
+      "to": "elm-street",
+      "minutes": 5,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "low",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Residential streets; usually seats available."
+    },
+    {
+      "line": "T2",
+      "from": "elm-street",
+      "to": "canal-side",
+      "minutes": 5,
+      "step_free": true,
+      "noise": 1,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "low",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Along the canal; one of the quietest stretches in Riverton."
+    },
+    {
+      "line": "T2",
+      "from": "canal-side",
+      "to": "old-town",
+      "minutes": 6,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "low",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Waterside then old streets; gentle pace."
+    },
+    {
+      "line": "T2",
+      "from": "old-town",
+      "to": "south-market",
+      "minutes": 4,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "moderate",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Short hop; market shoppers at midday."
+    },
+    {
+      "line": "T2",
+      "from": "south-market",
+      "to": "south-pier",
+      "minutes": 6,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "moderate",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Towards the pier; sea air, usually calm."
+    },
+    {
+      "line": "B1",
+      "from": "westfield",
+      "to": "clinic",
+      "minutes": 6,
+      "step_free": true,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "moderate",
+        "midday": "low",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Local bus; engine noise, frequent stops."
+    },
+    {
+      "line": "B1",
+      "from": "clinic",
+      "to": "central",
+      "minutes": 7,
+      "step_free": true,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "high",
+        "midday": "moderate",
+        "evening_peak": "high",
+        "evening": "low"
+      },
+      "sensory_notes": "Into the centre; traffic slows the bus at peak times."
+    },
+    {
+      "line": "B1",
+      "from": "central",
+      "to": "stadium",
+      "minutes": 6,
+      "step_free": false,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "moderate",
+        "midday": "low",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Stairs only at Stadium; very crowded on match days."
+    },
+    {
+      "line": "B1",
+      "from": "stadium",
+      "to": "eastvale",
+      "minutes": 6,
+      "step_free": false,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "low",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Stairs only at Stadium; quiet residential streets after that."
+    },
+    {
+      "line": "B2",
+      "from": "north-park",
+      "to": "hillcrest",
+      "minutes": 9,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "low",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Slow local bus with many stops; usually quiet."
+    },
+    {
+      "line": "B2",
+      "from": "hillcrest",
+      "to": "clinic",
+      "minutes": 10,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "low",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Winding local route; gentle but slow."
+    },
+    {
+      "line": "B2",
+      "from": "clinic",
+      "to": "library",
+      "minutes": 9,
+      "step_free": true,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "moderate",
+        "midday": "low",
+        "evening_peak": "moderate",
+        "evening": "low"
+      },
+      "sensory_notes": "Local bus through the west side; frequent stops."
+    },
+    {
+      "line": "B2",
+      "from": "library",
+      "to": "museum",
+      "minutes": 8,
+      "step_free": false,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "low",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Stairs only at Museum."
+    },
+    {
+      "line": "B2",
+      "from": "museum",
+      "to": "riverside",
+      "minutes": 9,
+      "step_free": false,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "low",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Stairs only at Museum; riverside stretch is calm."
+    },
+    {
+      "line": "B2",
+      "from": "riverside",
+      "to": "beach-road",
+      "minutes": 10,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "moderate",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Long coastal stretch; beachgoers at midday in summer."
+    },
+    {
+      "line": "B4",
+      "from": "old-town",
+      "to": "south-market",
+      "minutes": 4,
+      "step_free": true,
+      "noise": 3,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "moderate",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Short bus hop; market traffic at midday."
+    },
+    {
+      "line": "B4",
+      "from": "south-market",
+      "to": "beach-road",
+      "minutes": 6,
+      "step_free": true,
+      "noise": 2,
+      "crowding": {
+        "morning_peak": "low",
+        "midday": "moderate",
+        "evening_peak": "low",
+        "evening": "low"
+      },
+      "sensory_notes": "Towards the beach; usually seats available."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="system-ui, sans-serif">
+<rect width="1280" height="800" fill="#f6f4ef"/>
+<rect x="24" y="24" width="1232" height="752" rx="18" fill="#fffdf8" stroke="#cfd8d3"/>
+<line x1="461" y1="182" x2="385" y2="293" stroke="#2563eb" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="385" y1="293" x2="398" y2="393" stroke="#2563eb" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="398" y1="393" x2="442" y2="448" stroke="#2563eb" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="442" y1="448" x2="461" y2="523" stroke="#2563eb" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="461" y1="523" x2="410" y2="641" stroke="#2563eb" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="234" y1="207" x2="310" y2="256" stroke="#0f766e" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="310" y1="256" x2="385" y2="293" stroke="#0f766e" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="385" y1="293" x2="335" y2="368" stroke="#0f766e" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="335" y1="368" x2="442" y2="448" stroke="#0f766e" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="442" y1="448" x2="536" y2="455" stroke="#0f766e" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="536" y1="455" x2="461" y2="523" stroke="#0f766e" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="562" y1="145" x2="461" y2="182" stroke="#7c3aed" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="461" y1="182" x2="524" y2="256" stroke="#7c3aed" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="524" y1="256" x2="580" y2="343" stroke="#7c3aed" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="580" y1="343" x2="536" y2="455" stroke="#7c3aed" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="536" y1="455" x2="499" y2="591" stroke="#7c3aed" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="499" y1="591" x2="410" y2="641" stroke="#7c3aed" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="95" y1="368" x2="209" y2="355" stroke="#b45309" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="209" y1="355" x2="398" y2="393" stroke="#b45309" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="398" y1="393" x2="505" y2="393" stroke="#b45309" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="505" y1="393" x2="618" y2="417" stroke="#b45309" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="158" y1="145" x2="234" y2="207" stroke="#be185d" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="234" y1="207" x2="209" y2="355" stroke="#be185d" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="209" y1="355" x2="335" y2="368" stroke="#be185d" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="335" y1="368" x2="284" y2="455" stroke="#be185d" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="284" y1="455" x2="360" y2="566" stroke="#be185d" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="360" y1="566" x2="580" y2="659" stroke="#be185d" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="536" y1="455" x2="499" y2="591" stroke="#0369a1" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<line x1="499" y1="591" x2="580" y2="659" stroke="#0369a1" stroke-width="3" stroke-opacity="0.4" stroke-linecap="round"/>
+<polyline points="461,182 524,256 580,343 536,455 461,523" fill="none" stroke="#ffffff" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="461,182 524,256 580,343 536,455 461,523" fill="none" stroke="#1f2a2e" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="158" cy="145" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="169" y="149" font-size="13" fill="#1f2a2e">North Park</text>
+<circle cx="234" cy="207" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="245" y="211" font-size="13" fill="#1f2a2e">Hillcrest</text>
+<circle cx="310" cy="256" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="321" y="260" font-size="13" fill="#1f2a2e">Botanical Garden</text>
+<circle cx="385" cy="293" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="396" y="297" font-size="13" fill="#1f2a2e">University</text>
+<circle cx="461" cy="182" r="8" fill="#0f766e" stroke="#1f2a2e" stroke-width="2"/>
+<text x="472" y="186" font-size="13" fill="#1f2a2e">Northgate</text>
+<circle cx="562" cy="145" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="573" y="149" font-size="13" fill="#1f2a2e">Tech Park</text>
+<circle cx="524" cy="256" r="8" fill="#0f766e" stroke="#1f2a2e" stroke-width="2"/>
+<text x="535" y="260" font-size="13" fill="#1f2a2e">Elm Street</text>
+<circle cx="580" cy="343" r="8" fill="#0f766e" stroke="#1f2a2e" stroke-width="2"/>
+<text x="592" y="347" font-size="13" fill="#1f2a2e">Canal Side</text>
+<circle cx="95" cy="368" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="106" y="372" font-size="13" fill="#1f2a2e">Westfield</text>
+<circle cx="209" cy="355" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="220" y="359" font-size="13" fill="#1f2a2e">Clinic</text>
+<circle cx="335" cy="368" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="346" y="372" font-size="13" fill="#1f2a2e">Library</text>
+<circle cx="398" cy="393" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="409" y="397" font-size="13" fill="#1f2a2e">Central Station</text>
+<circle cx="442" cy="448" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="453" y="452" font-size="13" fill="#1f2a2e">Market Square</text>
+<circle cx="505" cy="393" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="516" y="397" font-size="13" fill="#1f2a2e">Stadium</text>
+<circle cx="618" cy="417" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="629" y="421" font-size="13" fill="#1f2a2e">Eastvale</text>
+<circle cx="284" cy="455" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="295" y="459" font-size="13" fill="#1f2a2e">Museum</text>
+<circle cx="536" cy="455" r="8" fill="#0f766e" stroke="#1f2a2e" stroke-width="2"/>
+<text x="547" y="459" font-size="13" fill="#1f2a2e">Old Town</text>
+<circle cx="461" cy="523" r="8" fill="#0f766e" stroke="#1f2a2e" stroke-width="2"/>
+<text x="472" y="527" font-size="13" fill="#1f2a2e">Harborfront</text>
+<circle cx="360" cy="566" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="371" y="570" font-size="13" fill="#1f2a2e">Riverside</text>
+<circle cx="499" cy="591" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="510" y="595" font-size="13" fill="#1f2a2e">South Market</text>
+<circle cx="410" cy="641" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="421" y="645" font-size="13" fill="#1f2a2e">South Pier</text>
+<circle cx="580" cy="659" r="5" fill="#fffdf8" stroke="#1f2a2e" stroke-width="2"/>
+<text x="592" y="663" font-size="13" fill="#1f2a2e">Beach Road</text>
+<text x="725" y="84" font-size="27" font-weight="700" fill="#1f2a2e">CalmCommute — app preview</text>
+<text x="725" y="120" font-size="16" font-weight="700" fill="#5c4a08">SAMPLE DATA · fictional Riverton</text>
+<text x="725" y="145" font-size="14" fill="#1f2a2e">Not live transit — do not use for real travel.</text>
+<text x="725" y="191" font-size="21" font-weight="700" fill="#1f2a2e">Northgate → Harborfront · quieter</text>
+<text x="725" y="221" font-size="17" fill="#1f2a2e">24 min total · 1 change · leave by 08:58 for 09:30</text>
+<text x="725" y="270" font-size="15" fill="#1f2a2e">Start at Northgate — head toward the clock tower</text>
+<text x="725" y="294" font-size="15" fill="#1f2a2e">entrance.</text>
+<text x="725" y="335" font-size="15" fill="#1f2a2e">Board the Tram T2 (tram) toward South Pier. Ride</text>
+<text x="725" y="359" font-size="15" fill="#1f2a2e">3 stops (about 16 min), passing Elm Street,</text>
+<text x="725" y="383" font-size="15" fill="#1f2a2e">Canal Side. Get off at Old Town.</text>
+<text x="725" y="424" font-size="15" fill="#1f2a2e">What to expect on this leg: low crowding</text>
+<text x="725" y="448" font-size="15" fill="#1f2a2e">(usually seats available), quiet, step-free.</text>
+<text x="725" y="489" font-size="15" fill="#1f2a2e">Change at Old Town (near the cobbled square by</text>
+<text x="725" y="513" font-size="15" fill="#1f2a2e">the fountain). Allow about 3 minutes to change.</text>
+<text x="725" y="554" font-size="15" fill="#1f2a2e">Board the Tram T1 (tram) toward Harborfront.</text>
+<text x="725" y="578" font-size="15" fill="#1f2a2e">Ride 1 stop (about 5 min). Get off at</text>
+<text x="725" y="602" font-size="15" fill="#1f2a2e">Harborfront.</text>
+<text x="725" y="643" font-size="15" fill="#1f2a2e">What to expect on this leg: moderate crowding</text>
+<text x="725" y="667" font-size="15" fill="#1f2a2e">(some standing at busy moments), quiet,</text>
+<text x="725" y="691" font-size="15" fill="#1f2a2e">step-free.</text>
+<text x="725" y="732" font-size="15" fill="#1f2a2e">Arrive at Harborfront, near the harbour railings</text>
+<text x="725" y="756" font-size="15" fill="#1f2a2e">by the ferry sign.</text>
+</svg>
